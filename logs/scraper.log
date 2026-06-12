@@ -1,0 +1,153 @@
+[11:34:14] ============================================================
+[11:34:14] WaiverPro Scraper � Starting
+[11:34:14] ============================================================
+[11:34:15] 
+Phase 1: Public pages (4 routes)
+[11:34:15] Scraping: landing (https://white-cliff-0bca3ed00.1.azurestaticapps.net/)
+[11:40:59] ============================================================
+[11:40:59] WaiverPro Scraper — Starting
+[11:40:59] ============================================================
+[11:40:59] 
+Phase 1: Public pages (4 routes)
+[11:40:59] Scraping: landing (https://white-cliff-0bca3ed00.1.azurestaticapps.net/)
+[11:41:13]   [WARN] networkidle timeout — proceeding anyway
+[11:41:38]   [screenshot] Screenshot saved: landing.png
+[11:41:38]   [OK] Extracted 8 elements
+[11:41:38] Scraping: login (https://white-cliff-0bca3ed00.1.azurestaticapps.net/login)
+[11:42:12]   [WARN] networkidle timeout — proceeding anyway
+[11:42:17]   [screenshot] Screenshot saved: login.png
+[11:42:17]   [OK] Extracted 8 elements
+[11:42:17] Scraping: privacy (https://white-cliff-0bca3ed00.1.azurestaticapps.net/privacy)
+[11:42:52]   [screenshot] Screenshot saved: privacy.png
+[11:42:53]   [OK] Extracted 34 elements
+[11:42:53] Scraping: terms (https://white-cliff-0bca3ed00.1.azurestaticapps.net/terms)
+[11:42:55]   [screenshot] Screenshot saved: terms.png
+[11:42:57]   [OK] Extracted 51 elements
+[11:42:57] 
+Phase 2: Authenticated pages (9 routes)
+[11:42:57] Logging in...
+[11:43:01]   [OK] Login successful
+[11:43:01] Scraping: my_applications (https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications)
+[11:43:11]   [screenshot] Screenshot saved: my_applications.png
+[11:43:13]   [OK] Extracted 52 elements
+[11:43:13] Scraping: facilities (https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/facilities)
+[11:43:19]   [screenshot] Screenshot saved: facilities.png
+[11:43:20]   [OK] Extracted 43 elements
+[11:43:20] Scraping: action_items (https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/action-items)
+[11:43:23]   [screenshot] Screenshot saved: action_items.png
+[11:43:24]   [OK] Extracted 38 elements
+[11:43:24] Scraping: user_management (https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/user-management)
+[11:43:27]   [screenshot] Screenshot saved: user_management.png
+[11:43:29]   [OK] Extracted 45 elements
+[11:43:29] Scraping: announcements (https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/announcements)
+[11:43:31]   [screenshot] Screenshot saved: announcements.png
+[11:43:33]   [OK] Extracted 40 elements
+[11:43:33] Scraping: settings (https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/settings)
+[11:43:35]   [screenshot] Screenshot saved: settings.png
+[11:43:37]   [OK] Extracted 64 elements
+[11:43:37] Scraping: faqs (https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/faqs)
+[11:43:40]   [screenshot] Screenshot saved: faqs.png
+[11:43:41]   [OK] Extracted 40 elements
+[11:43:41] Scraping: tickets (https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/tickets)
+[11:43:44]   [screenshot] Screenshot saved: tickets.png
+[11:43:47]   [OK] Extracted 73 elements
+[11:43:47] Scraping: contact (https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/contact)
+[11:43:49]   [screenshot] Screenshot saved: contact.png
+[11:43:51]   [OK] Extracted 36 elements
+[11:43:51] 
+[OK] Saved extraction to C:\Users\SRIya\OneDrive\Desktop\waiverpro-agent\data\extracted\extracted_ui.json
+[11:43:51] [OK] Saved 532 total elements to C:\Users\SRIya\OneDrive\Desktop\waiverpro-agent\data\extracted\all_elements.json
+[11:43:51] 
+── Coverage Summary ──────────────────────────────────────
+[11:43:51]   Pages scraped successfully : 13/13
+[11:43:51]   Pages failed               : 0/13
+[11:43:51]   [OK] landing                   8 elements  [success]
+[11:43:51]   [OK] login                     8 elements  [success]
+[11:43:51]   [OK] privacy                   34 elements  [success]
+[11:43:51]   [OK] terms                     51 elements  [success]
+[11:43:51]   [OK] my_applications           52 elements  [success]
+[11:43:51]   [OK] facilities                43 elements  [success]
+[11:43:51]   [OK] action_items              38 elements  [success]
+[11:43:51]   [OK] user_management           45 elements  [success]
+[11:43:51]   [OK] announcements             40 elements  [success]
+[11:43:51]   [OK] settings                  64 elements  [success]
+[11:43:51]   [OK] faqs                      40 elements  [success]
+[11:43:51]   [OK] tickets                   73 elements  [success]
+[11:43:51]   [OK] contact                   36 elements  [success]
+[17:05:58] ============================================================
+[17:05:58] WaiverPro Scraper v1.1 — Starting
+[17:05:58] ============================================================
+[17:06:02] 
+Phase 1: Public pages
+[17:06:02] Scraping: landing (extended wait for dynamic content)
+[17:06:12]   [screenshot] Screenshot saved: landing.png
+[17:06:13]   [OK] Extracted 43 elements from landing
+[17:06:13] Scraping: login (https://white-cliff-0bca3ed00.1.azurestaticapps.net/login)
+[17:06:15]   [screenshot] Screenshot saved: login.png
+[17:06:15]   [OK] Extracted 8 elements
+[17:06:15] Scraping: privacy (https://white-cliff-0bca3ed00.1.azurestaticapps.net/privacy)
+[17:06:16]   [screenshot] Screenshot saved: privacy.png
+[17:06:17]   [OK] Extracted 34 elements
+[17:06:17] Scraping: terms (https://white-cliff-0bca3ed00.1.azurestaticapps.net/terms)
+[17:06:19]   [screenshot] Screenshot saved: terms.png
+[17:06:19]   [OK] Extracted 51 elements
+[17:06:19] 
+Phase 2: Authenticated pages
+[17:06:19] Logging in...
+[17:06:22]   [OK] Login successful
+[17:06:22] Scraping: my_applications (https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications)
+[17:06:32]   [screenshot] Screenshot saved: my_applications.png
+[17:06:34]   [OK] Extracted 150 elements
+[17:06:34] Scraping: facilities (https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/facilities)
+[17:06:40]   [screenshot] Screenshot saved: facilities.png
+[17:06:41]   [OK] Extracted 87 elements
+[17:06:41] Scraping: action_items (https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/action-items)
+[17:06:44]   [screenshot] Screenshot saved: action_items.png
+[17:06:45]   [OK] Extracted 95 elements
+[17:06:45] Scraping: user_management (https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/user-management)
+[17:06:48]   [screenshot] Screenshot saved: user_management.png
+[17:06:49]   [OK] Extracted 72 elements
+[17:06:49] Scraping: announcements (https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/announcements)
+[17:06:51]   [screenshot] Screenshot saved: announcements.png
+[17:06:52]   [OK] Extracted 72 elements
+[17:06:52] Scraping: settings (https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/settings)
+[17:06:55]   [screenshot] Screenshot saved: settings.png
+[17:06:56]   [OK] Extracted 91 elements
+[17:06:56] Scraping: faqs (https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/faqs)
+[17:06:58]   [screenshot] Screenshot saved: faqs.png
+[17:06:59]   [OK] Extracted 62 elements
+[17:06:59] Scraping: tickets (https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/tickets)
+[17:07:03]   [screenshot] Screenshot saved: tickets.png
+[17:07:06]   [OK] Extracted 219 elements
+[17:07:06] Scraping: contact (https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/contact)
+[17:07:09]   [screenshot] Screenshot saved: contact.png
+[17:07:10]   [OK] Extracted 58 elements
+[17:07:10] 
+Phase 3: Modal content
+[17:07:10] Scraping: new_application (modal)
+[17:07:17]   [OK] Clicked New Application button using: button:has-text('New Application')
+[17:07:20]   [screenshot] Screenshot saved: new_application.png
+[17:07:23]   [OK] Extracted 177 elements from modal
+[17:07:24] 
+[OK] Saved extraction to C:\Users\SRIya\OneDrive\Desktop\waiverpro-agent\data\extracted\extracted_ui.json
+[17:07:24] [OK] Saved 1219 total elements to C:\Users\SRIya\OneDrive\Desktop\waiverpro-agent\data\extracted\all_elements.json
+[17:07:24] [OK] Coverage report saved to C:\Users\SRIya\OneDrive\Desktop\waiverpro-agent\data\extracted\coverage_report.json
+[17:07:24] 
+── Coverage Summary ──────────────────────────────────────
+[17:07:24]   Pages scraped successfully : 14/14
+[17:07:24]   Pages failed               : 0/14
+[17:07:24]   Total elements extracted   : 1219
+[17:07:24]   [OK] landing                   43 elements  [success]
+[17:07:24]   [OK] login                     8 elements  [success]
+[17:07:24]   [OK] privacy                   34 elements  [success]
+[17:07:24]   [OK] terms                     51 elements  [success]
+[17:07:24]   [OK] my_applications           150 elements  [success]
+[17:07:24]   [OK] facilities                87 elements  [success]
+[17:07:24]   [OK] action_items              95 elements  [success]
+[17:07:24]   [OK] user_management           72 elements  [success]
+[17:07:24]   [OK] announcements             72 elements  [success]
+[17:07:24]   [OK] settings                  91 elements  [success]
+[17:07:24]   [OK] faqs                      62 elements  [success]
+[17:07:24]   [OK] tickets                   219 elements  [success]
+[17:07:24]   [OK] contact                   58 elements  [success]
+[17:07:24]   [OK] new_application           177 elements  [success]

@@ -1,0 +1,970 @@
+[
+  {
+    "page_name": "landing",
+    "component_type": "heading_h1",
+    "expected_text_content": "Healthcare Waiver Management",
+    "guideline_reference": "Section 2: Accessing WaiverPro \u2014 The Landing Page",
+    "notes": "",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "landing",
+    "component_type": "paragraph",
+    "expected_text_content": "Streamline your regulatory waiver process from submission to approval",
+    "guideline_reference": "Section 2: Accessing WaiverPro \u2014 The Landing Page",
+    "notes": "tagline below heading",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "landing",
+    "component_type": "input_field",
+    "expected_text_content": "Search waivers",
+    "guideline_reference": "Section 2: Accessing WaiverPro \u2014 The Landing Page",
+    "notes": "placeholder text on search box",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "landing",
+    "component_type": "heading_h2",
+    "expected_text_content": "All Waiver Programs",
+    "guideline_reference": "Section 2: Accessing WaiverPro \u2014 The Landing Page",
+    "notes": "",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "landing",
+    "component_type": "button",
+    "expected_text_content": "Patient Needs Waiver (PNW) Request",
+    "guideline_reference": "Section 2: Accessing WaiverPro \u2014 The Landing Page",
+    "notes": "quick-filter tab",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "landing",
+    "component_type": "button",
+    "expected_text_content": "Program Flexibility (PF) Request",
+    "guideline_reference": "Section 2: Accessing WaiverPro \u2014 The Landing Page",
+    "notes": "quick-filter tab",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "landing",
+    "component_type": "button",
+    "expected_text_content": "Workforce Shortage Waiver (WSW) Request",
+    "guideline_reference": "Section 2: Accessing WaiverPro \u2014 The Landing Page",
+    "notes": "quick-filter tab",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "landing",
+    "component_type": "button",
+    "expected_text_content": "Getting Started",
+    "guideline_reference": "Section 2: Accessing WaiverPro \u2014 The Landing Page",
+    "notes": "top-right corner button \u2014 takes user to sign-in",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "landing",
+    "component_type": "link",
+    "expected_text_content": "Privacy Policy",
+    "guideline_reference": "Section 2: Accessing WaiverPro \u2014 The Landing Page",
+    "notes": "footer link",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "landing",
+    "component_type": "link",
+    "expected_text_content": "Terms of Service",
+    "guideline_reference": "Section 2: Accessing WaiverPro \u2014 The Landing Page",
+    "notes": "footer link",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "landing",
+    "component_type": "paragraph",
+    "expected_text_content": "Copyright \u00a9 2025 WaiverPro",
+    "guideline_reference": "Section 2: Accessing WaiverPro \u2014 The Landing Page",
+    "notes": "footer copyright line",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "login",
+    "component_type": "heading",
+    "expected_text_content": "Login to your account",
+    "guideline_reference": "Section 3: Signing In",
+    "notes": "",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "login",
+    "component_type": "label",
+    "expected_text_content": "Email",
+    "guideline_reference": "Section 3: Signing In",
+    "notes": "",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "login",
+    "component_type": "input_field",
+    "expected_text_content": "m@example.com",
+    "guideline_reference": "Section 3: Signing In",
+    "notes": "email field placeholder",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "login",
+    "component_type": "label",
+    "expected_text_content": "Password",
+    "guideline_reference": "Section 3: Signing In",
+    "notes": "",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "login",
+    "component_type": "button",
+    "expected_text_content": "Login",
+    "guideline_reference": "Section 3: Signing In",
+    "notes": "submit button",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "login",
+    "component_type": "link",
+    "expected_text_content": "Forgot your password?",
+    "guideline_reference": "Section 3: Signing In",
+    "notes": "password recovery link beside password field",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "sidebar",
+    "component_type": "nav_item",
+    "expected_text_content": "WaiverPro",
+    "guideline_reference": "Section 4: The Application Workspace & Navigation",
+    "notes": "brand name at top of sidebar",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "sidebar",
+    "component_type": "paragraph",
+    "expected_text_content": "Healthcare Waiver Management",
+    "guideline_reference": "Section 4: The Application Workspace & Navigation",
+    "notes": "label under brand name",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "sidebar",
+    "component_type": "button",
+    "expected_text_content": "+ New Application",
+    "guideline_reference": "Section 4: The Application Workspace & Navigation",
+    "notes": "primary action button in sidebar",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "sidebar",
+    "component_type": "nav_item",
+    "expected_text_content": "My Applications",
+    "guideline_reference": "Section 4: The Application Workspace & Navigation",
+    "notes": "",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "sidebar",
+    "component_type": "nav_item",
+    "expected_text_content": "Facilities",
+    "guideline_reference": "Section 4: The Application Workspace & Navigation",
+    "notes": "",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "sidebar",
+    "component_type": "nav_item",
+    "expected_text_content": "Action Items",
+    "guideline_reference": "Section 4: The Application Workspace & Navigation",
+    "notes": "",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "sidebar",
+    "component_type": "nav_item",
+    "expected_text_content": "User Management",
+    "guideline_reference": "Section 4: The Application Workspace & Navigation",
+    "notes": "",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "sidebar",
+    "component_type": "nav_item",
+    "expected_text_content": "Announcements",
+    "guideline_reference": "Section 4: The Application Workspace & Navigation",
+    "notes": "",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "sidebar",
+    "component_type": "nav_item",
+    "expected_text_content": "Settings",
+    "guideline_reference": "Section 4: The Application Workspace & Navigation",
+    "notes": "",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "sidebar",
+    "component_type": "nav_item",
+    "expected_text_content": "FAQs",
+    "guideline_reference": "Section 4: The Application Workspace & Navigation",
+    "notes": "under Support heading",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "sidebar",
+    "component_type": "nav_item",
+    "expected_text_content": "Tickets",
+    "guideline_reference": "Section 4: The Application Workspace & Navigation",
+    "notes": "under Support heading",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "sidebar",
+    "component_type": "nav_item",
+    "expected_text_content": "Contact",
+    "guideline_reference": "Section 4: The Application Workspace & Navigation",
+    "notes": "under Support heading",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "sidebar",
+    "component_type": "nav_item",
+    "expected_text_content": "Take a Tour",
+    "guideline_reference": "Section 4: The Application Workspace & Navigation",
+    "notes": "under Support heading",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "header",
+    "component_type": "button",
+    "expected_text_content": "Logout",
+    "guideline_reference": "Section 4: The Application Workspace & Navigation",
+    "notes": "in account avatar dropdown",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "my_applications",
+    "component_type": "heading_h1",
+    "expected_text_content": "My Applications",
+    "guideline_reference": "Section 5: My Applications",
+    "notes": "",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "my_applications",
+    "component_type": "button",
+    "expected_text_content": "All",
+    "guideline_reference": "Section 5: My Applications",
+    "notes": "waiver-type tab",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "my_applications",
+    "component_type": "button",
+    "expected_text_content": "Patient Needs Waiver (PNW) Request",
+    "guideline_reference": "Section 5: My Applications",
+    "notes": "waiver-type tab",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "my_applications",
+    "component_type": "button",
+    "expected_text_content": "Program Flexibility (PF) Request",
+    "guideline_reference": "Section 5: My Applications",
+    "notes": "waiver-type tab",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "my_applications",
+    "component_type": "button",
+    "expected_text_content": "Workforce Shortage Waiver (WSW) Request",
+    "guideline_reference": "Section 5: My Applications",
+    "notes": "waiver-type tab",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "my_applications",
+    "component_type": "button",
+    "expected_text_content": "All Applications",
+    "guideline_reference": "Section 5: My Applications",
+    "notes": "status chip",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "my_applications",
+    "component_type": "button",
+    "expected_text_content": "Draft",
+    "guideline_reference": "Section 5: My Applications",
+    "notes": "status chip",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "my_applications",
+    "component_type": "button",
+    "expected_text_content": "Submitted",
+    "guideline_reference": "Section 5: My Applications",
+    "notes": "status chip",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "my_applications",
+    "component_type": "button",
+    "expected_text_content": "In Review",
+    "guideline_reference": "Section 5: My Applications",
+    "notes": "status chip",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "my_applications",
+    "component_type": "button",
+    "expected_text_content": "Approved",
+    "guideline_reference": "Section 5: My Applications",
+    "notes": "status chip",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "my_applications",
+    "component_type": "button",
+    "expected_text_content": "Rejected",
+    "guideline_reference": "Section 5: My Applications",
+    "notes": "status chip",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "my_applications",
+    "component_type": "button",
+    "expected_text_content": "Evaluator Review",
+    "guideline_reference": "Section 5: My Applications",
+    "notes": "status chip",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "my_applications",
+    "component_type": "button",
+    "expected_text_content": "Manager Review",
+    "guideline_reference": "Section 5: My Applications",
+    "notes": "status chip",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "my_applications",
+    "component_type": "button",
+    "expected_text_content": "Revoked",
+    "guideline_reference": "Section 5: My Applications",
+    "notes": "status chip",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "my_applications",
+    "component_type": "button",
+    "expected_text_content": "Expired",
+    "guideline_reference": "Section 5: My Applications",
+    "notes": "status chip",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "my_applications",
+    "component_type": "table_header",
+    "expected_text_content": "Waiver ID",
+    "guideline_reference": "Section 5: My Applications",
+    "notes": "table column",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "my_applications",
+    "component_type": "table_header",
+    "expected_text_content": "Name",
+    "guideline_reference": "Section 5: My Applications",
+    "notes": "table column",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "my_applications",
+    "component_type": "table_header",
+    "expected_text_content": "Facility",
+    "guideline_reference": "Section 5: My Applications",
+    "notes": "table column",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "my_applications",
+    "component_type": "table_header",
+    "expected_text_content": "Type",
+    "guideline_reference": "Section 5: My Applications",
+    "notes": "table column",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "my_applications",
+    "component_type": "table_header",
+    "expected_text_content": "Status",
+    "guideline_reference": "Section 5: My Applications",
+    "notes": "table column",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "my_applications",
+    "component_type": "table_header",
+    "expected_text_content": "Created on",
+    "guideline_reference": "Section 5: My Applications",
+    "notes": "table column",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "my_applications",
+    "component_type": "heading_h2",
+    "expected_text_content": "Applications by Type",
+    "guideline_reference": "Section 5: My Applications",
+    "notes": "chart title",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "my_applications",
+    "component_type": "heading_h2",
+    "expected_text_content": "Applications Overview",
+    "guideline_reference": "Section 5: My Applications",
+    "notes": "chart title",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "new_application",
+    "component_type": "heading",
+    "expected_text_content": "New Waiver Application",
+    "guideline_reference": "Section 6: Submitting a New Waiver Application",
+    "notes": "panel title",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "new_application",
+    "component_type": "button",
+    "expected_text_content": "Waiver Type",
+    "guideline_reference": "Section 6: Submitting a New Waiver Application",
+    "notes": "step tab 1",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "new_application",
+    "component_type": "button",
+    "expected_text_content": "Select Location",
+    "guideline_reference": "Section 6: Submitting a New Waiver Application",
+    "notes": "step tab 2",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "new_application",
+    "component_type": "button",
+    "expected_text_content": "Fill Application",
+    "guideline_reference": "Section 6: Submitting a New Waiver Application",
+    "notes": "step tab 3",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "new_application",
+    "component_type": "heading",
+    "expected_text_content": "Select Waiver Type",
+    "guideline_reference": "Section 6: Submitting a New Waiver Application",
+    "notes": "",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "new_application",
+    "component_type": "button",
+    "expected_text_content": "Next",
+    "guideline_reference": "Section 6: Submitting a New Waiver Application",
+    "notes": "advance step button",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "facilities",
+    "component_type": "heading_h1",
+    "expected_text_content": "Facilities",
+    "guideline_reference": "Section 7: Facilities",
+    "notes": "",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "facilities",
+    "component_type": "button",
+    "expected_text_content": "All Facilities",
+    "guideline_reference": "Section 7: Facilities",
+    "notes": "status chip",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "facilities",
+    "component_type": "button",
+    "expected_text_content": "Due Soon",
+    "guideline_reference": "Section 7: Facilities",
+    "notes": "status chip",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "facilities",
+    "component_type": "button",
+    "expected_text_content": "Upcoming",
+    "guideline_reference": "Section 7: Facilities",
+    "notes": "status chip",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "facilities",
+    "component_type": "button",
+    "expected_text_content": "Scheduled",
+    "guideline_reference": "Section 7: Facilities",
+    "notes": "status chip",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "facilities",
+    "component_type": "button",
+    "expected_text_content": "Overdue",
+    "guideline_reference": "Section 7: Facilities",
+    "notes": "status chip",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "facilities",
+    "component_type": "button",
+    "expected_text_content": "No Status",
+    "guideline_reference": "Section 7: Facilities",
+    "notes": "status chip",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "facilities",
+    "component_type": "table_header",
+    "expected_text_content": "Name",
+    "guideline_reference": "Section 7: Facilities",
+    "notes": "table column",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "facilities",
+    "component_type": "table_header",
+    "expected_text_content": "Type",
+    "guideline_reference": "Section 7: Facilities",
+    "notes": "table column",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "facilities",
+    "component_type": "table_header",
+    "expected_text_content": "License Number",
+    "guideline_reference": "Section 7: Facilities",
+    "notes": "table column",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "facilities",
+    "component_type": "table_header",
+    "expected_text_content": "License Exp Date",
+    "guideline_reference": "Section 7: Facilities",
+    "notes": "table column",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "facilities",
+    "component_type": "table_header",
+    "expected_text_content": "Status",
+    "guideline_reference": "Section 7: Facilities",
+    "notes": "table column",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "facilities",
+    "component_type": "heading_h2",
+    "expected_text_content": "Facilities Status Overview",
+    "guideline_reference": "Section 7: Facilities",
+    "notes": "section below table",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "action_items",
+    "component_type": "heading_h1",
+    "expected_text_content": "Action Items",
+    "guideline_reference": "Section 8: Action Items",
+    "notes": "",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "action_items",
+    "component_type": "table_header",
+    "expected_text_content": "ID",
+    "guideline_reference": "Section 8: Action Items",
+    "notes": "table column",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "action_items",
+    "component_type": "table_header",
+    "expected_text_content": "Name",
+    "guideline_reference": "Section 8: Action Items",
+    "notes": "table column",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "action_items",
+    "component_type": "table_header",
+    "expected_text_content": "Status",
+    "guideline_reference": "Section 8: Action Items",
+    "notes": "table column",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "action_items",
+    "component_type": "table_header",
+    "expected_text_content": "Priority",
+    "guideline_reference": "Section 8: Action Items",
+    "notes": "table column",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "action_items",
+    "component_type": "table_header",
+    "expected_text_content": "Due Date",
+    "guideline_reference": "Section 8: Action Items",
+    "notes": "table column",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "user_management",
+    "component_type": "heading_h1",
+    "expected_text_content": "User Management",
+    "guideline_reference": "Section 9: User Management",
+    "notes": "",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "user_management",
+    "component_type": "button",
+    "expected_text_content": "Members",
+    "guideline_reference": "Section 9: User Management",
+    "notes": "tab",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "user_management",
+    "component_type": "button",
+    "expected_text_content": "Pending Invites",
+    "guideline_reference": "Section 9: User Management",
+    "notes": "tab",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "user_management",
+    "component_type": "button",
+    "expected_text_content": "Invite User",
+    "guideline_reference": "Section 9: User Management",
+    "notes": "top-right button",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "user_management",
+    "component_type": "table_header",
+    "expected_text_content": "Name",
+    "guideline_reference": "Section 9: User Management",
+    "notes": "table column",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "user_management",
+    "component_type": "table_header",
+    "expected_text_content": "Email",
+    "guideline_reference": "Section 9: User Management",
+    "notes": "table column",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "user_management",
+    "component_type": "table_header",
+    "expected_text_content": "Associated Facilities",
+    "guideline_reference": "Section 9: User Management",
+    "notes": "table column",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "user_management",
+    "component_type": "table_header",
+    "expected_text_content": "Last Updated",
+    "guideline_reference": "Section 9: User Management",
+    "notes": "table column",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "user_management",
+    "component_type": "table_header",
+    "expected_text_content": "Actions",
+    "guideline_reference": "Section 9: User Management",
+    "notes": "table column",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "announcements",
+    "component_type": "heading_h1",
+    "expected_text_content": "Announcements",
+    "guideline_reference": "Section 10: Announcements",
+    "notes": "",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "announcements",
+    "component_type": "paragraph",
+    "expected_text_content": "Stay up to date with important system and program updates.",
+    "guideline_reference": "Section 10: Announcements",
+    "notes": "page subtitle",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "contact",
+    "component_type": "heading_h1",
+    "expected_text_content": "Contact",
+    "guideline_reference": "Section 11: Support \u2014 Contact",
+    "notes": "",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "contact",
+    "component_type": "paragraph",
+    "expected_text_content": "Get in touch with our support team",
+    "guideline_reference": "Section 11: Support \u2014 Contact",
+    "notes": "page subtitle",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "contact",
+    "component_type": "paragraph",
+    "expected_text_content": "support@waiverpro.com",
+    "guideline_reference": "Section 11: Support \u2014 Contact",
+    "notes": "support email address \u2014 CRITICAL",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "contact",
+    "component_type": "paragraph",
+    "expected_text_content": "+1 (555) 123-4567",
+    "guideline_reference": "Section 11: Support \u2014 Contact",
+    "notes": "support phone number",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "contact",
+    "component_type": "paragraph",
+    "expected_text_content": "123 Healthcare Plaza, Suite 400, New York, NY 10001",
+    "guideline_reference": "Section 11: Support \u2014 Contact",
+    "notes": "support address",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "contact",
+    "component_type": "paragraph",
+    "expected_text_content": "Monday",
+    "guideline_reference": "Section 11: Support \u2014 Contact",
+    "notes": "business hours contain Monday",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "contact",
+    "component_type": "paragraph",
+    "expected_text_content": "9:00 AM",
+    "guideline_reference": "Section 11: Support \u2014 Contact",
+    "notes": "business hours open time",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "contact",
+    "component_type": "paragraph",
+    "expected_text_content": "6:00 PM EST",
+    "guideline_reference": "Section 11: Support \u2014 Contact",
+    "notes": "business hours close time",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "contact",
+    "component_type": "button",
+    "expected_text_content": "Send Message",
+    "guideline_reference": "Section 11: Support \u2014 Contact",
+    "notes": "contact form submit button",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "contact",
+    "component_type": "label",
+    "expected_text_content": "Name",
+    "guideline_reference": "Section 11: Support \u2014 Contact",
+    "notes": "contact form field",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "contact",
+    "component_type": "label",
+    "expected_text_content": "Email",
+    "guideline_reference": "Section 11: Support \u2014 Contact",
+    "notes": "contact form field",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "contact",
+    "component_type": "label",
+    "expected_text_content": "Subject",
+    "guideline_reference": "Section 11: Support \u2014 Contact",
+    "notes": "contact form field",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "contact",
+    "component_type": "label",
+    "expected_text_content": "Message",
+    "guideline_reference": "Section 11: Support \u2014 Contact",
+    "notes": "contact form field",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "tickets",
+    "component_type": "heading_h1",
+    "expected_text_content": "Support Tickets",
+    "guideline_reference": "Section 11: Support \u2014 Tickets",
+    "notes": "",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "tickets",
+    "component_type": "paragraph",
+    "expected_text_content": "Track and manage your support tickets.",
+    "guideline_reference": "Section 11: Support \u2014 Tickets",
+    "notes": "page subtitle",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "tickets",
+    "component_type": "button",
+    "expected_text_content": "+ New Ticket",
+    "guideline_reference": "Section 11: Support \u2014 Tickets",
+    "notes": "create ticket button",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "faqs",
+    "component_type": "heading_h1",
+    "expected_text_content": "FAQs",
+    "guideline_reference": "Section 11: Support \u2014 FAQs",
+    "notes": "",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "faqs",
+    "component_type": "paragraph",
+    "expected_text_content": "Frequently asked questions about WaiverPro",
+    "guideline_reference": "Section 11: Support \u2014 FAQs",
+    "notes": "page subtitle",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "settings",
+    "component_type": "heading_h1",
+    "expected_text_content": "Settings",
+    "guideline_reference": "Section 12: Settings",
+    "notes": "",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "settings",
+    "component_type": "paragraph",
+    "expected_text_content": "Manage your account and preferences",
+    "guideline_reference": "Section 12: Settings",
+    "notes": "page subtitle",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "settings",
+    "component_type": "heading_h2",
+    "expected_text_content": "Profile Information",
+    "guideline_reference": "Section 12: Settings",
+    "notes": "",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "settings",
+    "component_type": "heading_h2",
+    "expected_text_content": "Notifications",
+    "guideline_reference": "Section 12: Settings",
+    "notes": "",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "settings",
+    "component_type": "heading_h2",
+    "expected_text_content": "Security",
+    "guideline_reference": "Section 12: Settings",
+    "notes": "",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "settings",
+    "component_type": "heading_h2",
+    "expected_text_content": "Features",
+    "guideline_reference": "Section 12: Settings",
+    "notes": "",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "settings",
+    "component_type": "button",
+    "expected_text_content": "Save Changes",
+    "guideline_reference": "Section 12: Settings",
+    "notes": "profile save button",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "settings",
+    "component_type": "button",
+    "expected_text_content": "Change Password",
+    "guideline_reference": "Section 12: Settings",
+    "notes": "security section button",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "settings",
+    "component_type": "paragraph",
+    "expected_text_content": "Email Notifications",
+    "guideline_reference": "Section 12: Settings",
+    "notes": "notification toggle label",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "settings",
+    "component_type": "paragraph",
+    "expected_text_content": "Status Updates",
+    "guideline_reference": "Section 12: Settings",
+    "notes": "notification toggle label",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "settings",
+    "component_type": "paragraph",
+    "expected_text_content": "Action Items",
+    "guideline_reference": "Section 12: Settings",
+    "notes": "notification toggle label",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "settings",
+    "component_type": "paragraph",
+    "expected_text_content": "Facilities Status Tracking",
+    "guideline_reference": "Section 12: Settings",
+    "notes": "features toggle label",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  },
+  {
+    "page_name": "settings",
+    "component_type": "paragraph",
+    "expected_text_content": "FAQ Assistant Chatbot",
+    "guideline_reference": "Section 12: Settings",
+    "notes": "features toggle label",
+    "extracted_at": "2026-06-11T11:35:57.634927+00:00"
+  }
+]

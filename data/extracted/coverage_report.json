@@ -1,0 +1,85 @@
+{
+  "generated_at": "2026-06-11T11:37:24.358290+00:00",
+  "total_pages": 14,
+  "fully_covered": [
+    {
+      "page": "landing",
+      "elements": 43
+    },
+    {
+      "page": "privacy",
+      "elements": 34
+    },
+    {
+      "page": "terms",
+      "elements": 51
+    },
+    {
+      "page": "my_applications",
+      "elements": 150
+    },
+    {
+      "page": "facilities",
+      "elements": 87
+    },
+    {
+      "page": "action_items",
+      "elements": 95
+    },
+    {
+      "page": "user_management",
+      "elements": 72
+    },
+    {
+      "page": "announcements",
+      "elements": 72
+    },
+    {
+      "page": "settings",
+      "elements": 91
+    },
+    {
+      "page": "faqs",
+      "elements": 62
+    },
+    {
+      "page": "tickets",
+      "elements": 219
+    },
+    {
+      "page": "contact",
+      "elements": 58
+    },
+    {
+      "page": "new_application",
+      "elements": 177
+    }
+  ],
+  "partially_covered": [
+    {
+      "page": "login",
+      "elements": 8,
+      "reason": "Low element count \u2014 dynamic content may not have fully rendered"
+    }
+  ],
+  "not_covered": [],
+  "known_gaps": [
+    {
+      "area": "New Application modal (Section 6)",
+      "reason": "Panel opens as a JS overlay with no dedicated URL. Captured via simulated click \u2014 coverage may be incomplete if the button selector changed."
+    },
+    {
+      "area": "Individual application detail pages",
+      "reason": "These require specific waiver IDs in the URL which vary per account. Not covered in this run."
+    },
+    {
+      "area": "Visual/styling compliance",
+      "reason": "This agent checks text content only. Colors, fonts, spacing, and iconography are not verified."
+    },
+    {
+      "area": "Contact page dynamic content",
+      "reason": "Contact info (email, phone, address) may be rendered inside a component that requires scrolling or JS interaction to display. Flagged discrepancies here should be manually verified."
+    }
+  ],
+  "total_elements": 1219
+}

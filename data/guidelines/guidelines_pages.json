@@ -1,0 +1,110 @@
+[
+  {
+    "page_number": 1,
+    "text": "HEALTHCARE WAIVER MANAGEMENT WaiverPro User Guidelines & Reference Manual Document version 1.0 Effective date: June 2026 Applies to: WaiverPro Web Application (Provider Portal) OFFICIAL USER GUIDE"
+  },
+  {
+    "page_number": 2,
+    "text": "CONTENTS Table of Contents 1. About This Guide 2. Accessing WaiverPro \u2014 The Landing Page 3. Signing In 4. The Application Workspace & Navigation 5. My Applications 6. Submitting a New Waiver Application 7. Facilities 8. Action Items 9. User Management 10. Announcements 11. Support \u2014 FAQs, Tickets & Contact 12. Settings 13. Legal \u2014 Privacy & Terms 14. Appendix \u2014 Status Reference"
+  },
+  {
+    "page_number": 3,
+    "text": "SECTION 1 About This Guide WaiverPro is a web-based platform for managing healthcare regulatory waiver requests from submission through approval. This manual explains how to navigate the application, submit and track waiver requests, manage facilities and users, and obtain support. Who should use this guide This guide is written for provider-portal users \u2014 facility administrators and staff who prepare, submit, and monitor waiver applications on behalf of their organisation. Scope This document describes the provider-facing web application. Every screen, label, and button described here reflects the live product. Figures show live account data; the specific records on your screen will differ from the examples pictured. CONVENTIONS Button labels and on-screen text are shown in bold. Web addresses and field values are shown in monospace . Each section also lists the URL path of the screen it describes, relative to the site\u2019s base address."
+  },
+  {
+    "page_number": 4,
+    "text": "SECTION 2 Accessing WaiverPro \u2014 The Landing Page URL / Open WaiverPro in your web browser. The public landing page introduces the platform and lists the waiver programs currently available. Figure 2.1 \u2014 The WaiverPro landing page: heading, search bar, and the Getting Started button. Key elements of the landing page: Heading \u2014 \u201cHealthcare Waiver Management\u201d, with the tagline \u201cStreamline your regulatory waiver process from submission to approval\u201d. Search waivers \u2014 the search box (placeholder Search waivers ) filters the program list by name. All Waiver Programs \u2014 quick-filter buttons name each program, and each published program appears as a card showing its name, description, Processing Time, Waiver Period, and an eligibility checklist. A program that is not currently open shows a status note (for example, \u201cExpired\u201d, with the dates it was available). Getting Started \u2014 the button in the top-right corner takes you to the sign-in screen. Footer \u2014 links to Privacy Policy and Terms of Service, with the line \u201cCopyright \u00a9 2025 WaiverPro\u201d."
+  },
+  {
+    "page_number": 5,
+    "text": "Figure 2.2 \u2014 The All Waiver Programs section, listing each program as a detailed card. To begin, click Getting Started in the top-right corner of the page."
+  },
+  {
+    "page_number": 6,
+    "text": "SECTION 3 Signing In URL /login The sign-in screen authenticates you into the provider portal. Figure 3.1 \u2014 The sign-in screen. 1. Enter your Email (placeholder m@example.com ). 2. Enter your Password. Passwords must be at least 6 characters. 3. Click Login. If you have forgotten your password, use the Forgot your password? link beside the password field to begin recovery. After a successful sign-in you are taken to the My Applications dashboard."
+  },
+  {
+    "page_number": 7,
+    "text": "SECTION 4 The Application Workspace & Navigation URL Shared by all signed-in pages ( /dashboard/\u2026 ) Once signed in, every page shares a common layout: a fixed sidebar on the left and a header along the top. Figure 4.1 \u2014 The signed-in workspace. The sidebar (left) provides navigation; the header (top) provides search, notifications, and your account menu. The sidebar At the top of the sidebar the brand WaiverPro appears with the label \u201cHealthcare Waiver Management\u201d, followed by the primary action button + New Application. The navigation items, in order, are: My Applications \u2014 your waiver applications dashboard. Facilities \u2014 facilities you manage or belong to."
+  },
+  {
+    "page_number": 8,
+    "text": "Action Items \u2014 pending items that require your attention. User Management \u2014 manage the users in your organisation. Announcements \u2014 system and program updates. Settings \u2014 account and preference settings. Below a Support heading, four further items appear: FAQs, Tickets, Contact, and Take a Tour (which launches a guided walkthrough of the interface). The header Search \u2014 a search box for the current page. Notifications \u2014 a bell icon with a badge showing the number of outstanding action items. Account \u2014 your initials appear as an avatar; opening it reveals your email address and a Logout button. TIP The + New Application button is available from the sidebar on every page, so you can start a waiver request at any time."
+  },
+  {
+    "page_number": 9,
+    "text": "SECTION 5 My Applications URL /dashboard/my-applications The My Applications dashboard is your home screen. It lists your waiver applications and summarises them in two charts. Figure 5.1 \u2014 The My Applications dashboard: waiver-type tabs, status filters, the applications table, and the two summary charts. Filtering the list Two layers of filters narrow the table, each showing a live count: Waiver-type tabs \u2014 All, Patient Needs Waiver (PNW) Request, Program Flexibility (PF) Request, and Workforce Shortage Waiver (WSW) Request. Status chips \u2014 All Applications, Draft, Submitted, Reopen, In Review, Rejected, Approved, Evaluator Review, Manager Review, Revoked, and Expired."
+  },
+  {
+    "page_number": 10,
+    "text": "The applications table Applications are listed with the columns Waiver ID, Name, Facility, Type, Status, and Created on. Use the Rows per page control and the page arrows to page through results. Summary charts Applications by Type \u2014 a doughnut chart breaking your applications down by waiver type (PNW, PF, WSW). Applications Overview \u2014 a doughnut chart breaking your applications down by status."
+  },
+  {
+    "page_number": 11,
+    "text": "SECTION 6 Submitting a New Waiver Application URL Opens as a panel over the current page (no dedicated URL) Click + New Application in the sidebar to open the application panel. A progress bar and the step tabs Waiver Type, Select Location, and Fill Application show where you are. Figure 6.1 \u2014 The New Waiver Application panel, open at step one, \u201cSelect Waiver Type\u201d. Step 1 \u2014 Waiver Type Under \u201cSelect Waiver Type\u201d, choose the waiver request that best matches your needs. Each type \u2014 Patient Needs Waiver (PNW) Request, Program Flexibility (PF) Request, and Workforce Shortage Waiver (WSW) Request \u2014 appears as a selectable card with a description. A type that is not currently open is marked (for example, \u201cExpired\u201d) and cannot be selected; the panel notes the dates it was available. Step 2 \u2014 Select Location Choose the facility (and facility type) the request applies to. Step 3 \u2014 Fill Application Complete the request details \u2014 contact number, dates, description, supporting documents, and the required acknowledgement \u2014 then submit."
+  },
+  {
+    "page_number": 12,
+    "text": "Use Next to advance through the steps; you can return to an earlier step to make changes, and submit your completed request on the final step. The \u00d7 button in the top-right corner closes the panel at any time."
+  },
+  {
+    "page_number": 13,
+    "text": "SECTION 7 Facilities URL /dashboard/facilities The Facilities page lists the facilities in your organisation and tracks the status of their waiver applications. Figure 7.1 \u2014 The Facilities page, with status filters, the facilities table, and the Facilities Status Overview. Filters A row of status chips filters by application due-date status: All Facilities, Due Soon, Upcoming, Scheduled, Overdue, and No Status. You can further filter by Role and Type, or search by name."
+  },
+  {
+    "page_number": 14,
+    "text": "NOTE The status chips and the Status / License Exp Date columns are part of the Facilities Status Tracking feature, which can be turned on or off under Settings \u2192 Features. The facilities table Facilities are listed with the columns Name, Type, License Number, License Exp Date, and Status. Below the table, the Facilities Status Overview summarises the portfolio. Use the paging controls to move through results."
+  },
+  {
+    "page_number": 15,
+    "text": "SECTION 8 Action Items URL /dashboard/action-items The Action Items page collects pending items that require your attention. Figure 8.1 \u2014 The Action Items page, with the items table and the status summary chart. Items are listed with the columns ID, Name, Status, Priority, and Due Date. Each Name links to the relevant record so you can act on it. You can filter the list by Status and Priority using the controls at the top right. Status values include Done and In Process. Priority values are High, Medium, and Low. Due Date shows how far an item is overdue or when it is due."
+  },
+  {
+    "page_number": 16,
+    "text": "A summary doughnut chart shows the total number of action items broken down by priority. The same outstanding count is reflected by the notification badge in the header."
+  },
+  {
+    "page_number": 17,
+    "text": "SECTION 9 User Management URL /dashboard/user-management The User Management page lets organisation administrators view and manage the people who can access WaiverPro on behalf of the organisation. Figure 9.1 \u2014 The User Management page. Two tabs separate current Members from Pending Invites, each showing a count. The table lists each user with the columns Name, Email, Associated Facilities, Last Updated, and Actions (edit and remove). To add someone, click Invite User in the top-right corner. Use the search box to locate a specific user, and the paging controls to move through the list."
+  },
+  {
+    "page_number": 18,
+    "text": "SECTION 10 Announcements URL /dashboard/announcements The Announcements page keeps you informed: \u201cStay up to date with important system and program updates.\u201d Figure 10.1 \u2014 The Announcements page. Each announcement shows its title, a status badge \u2014 Active, Upcoming, or Expired \u2014 an optional priority badge (High, Medium, or Low), and its date. Click an announcement to expand and read its full detail. A search box helps you find a specific announcement."
+  },
+  {
+    "page_number": 19,
+    "text": "SECTION 11 Support \u2014 FAQs, Tickets & Contact The Support section of the sidebar offers three ways to get help. FAQs URL /dashboard/faqs The FAQs page answers common questions about WaiverPro. Click any question to expand its answer. Figure 11.1 \u2014 The FAQs page. Support Tickets URL /dashboard/tickets"
+  },
+  {
+    "page_number": 20,
+    "text": "The Tickets page (\u201cSupport Tickets \u2014 Track and manage your support tickets.\u201d) lists your tickets as cards showing the ticket number, status and priority badges, and the created/updated times. Filter by Status and Priority, and open any ticket with View Details. Click + New Ticket to raise one. Figure 11.2 \u2014 The Support Tickets page. In the Create New Support Ticket panel, provide a Title, choose the Related Application, select a Category and Sub Category, add a Description, attach any files, and click Create Ticket."
+  },
+  {
+    "page_number": 21,
+    "text": "Figure 11.3 \u2014 The Create New Support Ticket panel. Contact URL /dashboard/contact The Contact page (\u201cGet in touch with our support team\u201d) provides a message form and the support team\u2019s direct details."
+  },
+  {
+    "page_number": 22,
+    "text": "Figure 11.4 \u2014 The Contact page. Support contact details: Email: support@waiverpro.com Phone: +1 (555) 123-4567 Address: 123 Healthcare Plaza, Suite 400, New York, NY 10001 Business hours: Monday \u2013 Friday, 9:00 AM \u2013 6:00 PM EST (closed weekends) Messages sent through the form are typically answered within 24 hours during business days."
+  },
+  {
+    "page_number": 23,
+    "text": "SECTION 12 Settings URL /dashboard/settings The Settings page (\u201cManage your account and preferences\u201d) shows your organisation and is organised into four cards. Figure 12.1 \u2014 The Settings page. Organisation \u2014 the organisation your account belongs to is shown at the top of the page. Profile Information \u2014 your first name, last name, email (read-only), and phone number. Click Save Changes to update. Notifications \u2014 toggles for Email Notifications, Status Updates, and Action Items."
+  },
+  {
+    "page_number": 24,
+    "text": "Security \u2014 change your password. A new password must be at least 6 characters long. Click Change Password to apply. Features \u2014 toggle experimental or upcoming features: Facilities Status Tracking (shows application due dates and status on the Facilities page) and the FAQ Assistant Chatbot (off by default)."
+  },
+  {
+    "page_number": 25,
+    "text": "SECTION 13 Legal \u2014 Privacy & Terms URL /privacy \u00b7 /terms The Privacy Policy and Terms of Service are linked from the footer of the landing page and are available without signing in. Figure 13.1 \u2014 The Privacy Policy page."
+  },
+  {
+    "page_number": 26,
+    "text": "Figure 13.2 \u2014 The Terms of Service page. Each page is dated \u201cLast updated: December 2025\u201d and provides a Back to Home link."
+  },
+  {
+    "page_number": 27,
+    "text": "APPENDIX Appendix \u2014 Status Reference The following values appear throughout WaiverPro. Waiver application \u2014 types & statuses Waiver types Application statuses Patient Needs Waiver (PNW), Program Draft, Submitted, Reopen, In Review, Evaluator Review, Flexibility (PF), Workforce Shortage Waiver Manager Review, Approved, Rejected, Revoked, Expired (WSW) Action items Status Priority Done, In Process High, Medium, Low Support tickets Status Priority Open, In Progress, Resolved, Closed High, Medium, Low Announcements Status Meaning Active Currently in effect. Upcoming Scheduled to take effect. Expired No longer in effect. \u2014 End of document \u2014"
+  }
+]
